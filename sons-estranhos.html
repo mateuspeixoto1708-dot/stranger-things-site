@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Sons Estranhos | Stranger Things</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Courier New', monospace;
+  background:#000;
+  color:#ff5555;
+  text-align:center;
+}
+
+h1{
+  margin-top:40px;
+  text-shadow:0 0 15px red;
+}
+
+button{
+  margin:15px;
+  padding:15px 25px;
+  background:#220000;
+  color:#fff;
+  border:1px solid darkred;
+  cursor:pointer;
+  font-size:16px;
+}
+
+button:hover{
+  background:darkred;
+}
+
+a{
+  color:#ff5555;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🔊 Sons do Mundo Invertido</h1>
+
+<p>Clique por sua conta e risco...</p>
+
+<button onclick="playSound('s1')">👹 Som Estranho</button>
+<button onclick="playSound('s2')">🌌 Ambiente Sombrio</button>
+<button onclick="playSound('s3')">⚡ Energia Estranha</button>
+
+<p><a href="index.html">← Voltar</a></p>
+
+<audio id="s1" src="https://www.soundjay.com/horror/sounds/ghost-ambience-1.mp3"></audio>
+<audio id="s2" src="https://www.soundjay.com/horror/sounds/creepy-ambience-2.mp3"></audio>
+<audio id="s3" src="https://www.soundjay.com/horror/sounds/horror-hit-1.mp3"></audio>
+
+<script>
+function playSound(id){
+  document.getElementById(id).play();
+}
+</script>
+
+</body>
+</html>

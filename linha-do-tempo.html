@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Linha do Tempo | Stranger Things</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Courier New', monospace;
+  background:#000;
+  color:#fff;
+}
+
+header{
+  text-align:center;
+  padding:30px;
+  background:#120000;
+  border-bottom:3px solid darkred;
+}
+
+h1{
+  color:red;
+  text-shadow:0 0 15px darkred;
+}
+
+.container{
+  max-width:900px;
+  margin:40px auto;
+  padding:20px;
+}
+
+.temporadas{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+button{
+  margin:5px;
+  padding:10px 20px;
+  background:#220000;
+  color:#fff;
+  border:1px solid darkred;
+  cursor:pointer;
+}
+
+button:hover{
+  background:darkred;
+}
+
+.eventos{
+  display:none;
+  background:rgba(20,0,0,0.85);
+  padding:25px;
+  border:1px solid #550000;
+  margin-bottom:20px;
+}
+
+.eventos.active{
+  display:block;
+}
+
+.evento{
+  margin-bottom:15px;
+  padding-left:15px;
+  border-left:3px solid darkred;
+}
+
+.evento h3{
+  color:#ff5555;
+  margin-bottom:5px;
+}
+
+a{
+  color:#ff5555;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LINHA DO TEMPO</h1>
+  <p><a href="index.html">← Voltar ao início</a></p>
+</header>
+
+<div class="container">
+
+  <div class="temporadas">
+    <button onclick="show('t1')">Temporada 1</button>
+    <button onclick="show('t2')">Temporada 2</button>
+    <button onclick="show('t3')">Temporada 3</button>
+    <button onclick="show('t4')">Temporada 4</button>
+  </div>
+
+  <div id="t1" class="eventos active">
+    <div class="evento">
+      <h3>1983 – Desaparecimento de Will</h3>
+      <p>Will Byers desaparece misteriosamente após fugir de uma criatura.</p>
+    </div>
+    <div class="evento">
+      <h3>Eleven aparece</h3>
+      <p>Uma garota com poderes psíquicos foge do laboratório.</p>
+    </div>
+    <div class="evento">
+      <h3>Demogorgon</h3>
+      <p>A criatura do Mundo Invertido começa a atacar Hawkins.</p>
+    </div>
+  </div>
+
+  <div id="t2" class="eventos">
+    <div class="evento">
+      <h3>Will possuído</h3>
+      <p>O Mind Flayer começa a controlar Will.</p>
+    </div>
+    <div class="evento">
+      <h3>Portais aumentam</h3>
+      <p>O Mundo Invertido começa a se espalhar.</p>
+    </div>
+  </div>
+
+  <div id="t3" class="eventos">
+    <div class="evento">
+      <h3>Starcourt Mall</h3>
+      <p>Novo shopping se torna o centro dos eventos.</p>
+    </div>
+    <div class="evento">
+      <h3>Base russa</h3>
+      <p>Russos tentam abrir portais para outra dimensão.</p>
+    </div>
+  </div>
+
+  <div id="t4" class="eventos">
+    <div class="evento">
+      <h3>Vecna</h3>
+      <p>Um novo vilão surge atacando vítimas com traumas.</p>
+    </div>
+    <div class="evento">
+      <h3>Hawkins em perigo</h3>
+      <p>Fendas dimensionais começam a se abrir pela cidade.</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function show(id){
+  document.querySelectorAll('.eventos').forEach(e => e.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>

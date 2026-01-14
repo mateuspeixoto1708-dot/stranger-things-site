@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Mapa de Hawkins | Stranger Things</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Courier New', monospace;
+  background:#000;
+  color:#fff;
+}
+
+header{
+  text-align:center;
+  padding:25px;
+  background:#120000;
+  border-bottom:3px solid darkred;
+}
+
+h1{
+  color:red;
+  text-shadow:0 0 15px darkred;
+}
+
+nav{
+  text-align:center;
+  margin:20px;
+}
+
+button{
+  margin:5px;
+  padding:10px 20px;
+  background:#220000;
+  color:#fff;
+  border:1px solid darkred;
+  cursor:pointer;
+  font-size:14px;
+}
+
+button:hover{
+  background:darkred;
+}
+
+.map-container{
+  max-width:900px;
+  margin:30px auto;
+  padding:20px;
+  background:rgba(20,0,0,0.85);
+  border:1px solid #550000;
+}
+
+.map{
+  display:none;
+  margin-top:20px;
+}
+
+.map.active{
+  display:block;
+}
+
+.location{
+  padding:10px;
+  margin:8px 0;
+  border:1px dashed #440000;
+}
+
+.normal .location{ color:#b5ffb5; }
+.invertido .location{ color:#ff6666; }
+.dimx .location{ color:#aa66ff; }
+
+a{
+  color:#ff5555;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MAPA DE HAWKINS</h1>
+  <p><a href="index.html">← Voltar ao início</a></p>
+</header>
+
+<nav>
+  <button onclick="showMap('normal')">🌎 Hawkins</button>
+  <button onclick="showMap('invertido')">🌌 Mundo Invertido</button>
+  <button onclick="showMap('dimx')">❌ Dimensão-X</button>
+</nav>
+
+<div class="map-container">
+
+  <div id="normal" class="map normal active">
+    <h2>🌎 Hawkins (Mundo Real)</h2>
+    <div class="location">🏫 Escola de Hawkins</div>
+    <div class="location">🏠 Casa dos Byers</div>
+    <div class="location">🧪 Laboratório de Hawkins</div>
+    <div class="location">🛍️ Starcourt Mall</div>
+    <div class="location">🌲 Floresta de Hawkins</div>
+  </div>
+
+  <div id="invertido" class="map invertido">
+    <h2>🌌 Hawkins – Mundo Invertido</h2>
+    <div class="location">🏫 Escola (corrompida)</div>
+    <div class="location">🏠 Casa dos Byers (tomada por vines)</div>
+    <div class="location">🧠 Torre do Mind Flayer</div>
+    <div class="location">🌫️ Névoa tóxica</div>
+    <div class="location">👹 Ninhos de Demogorgons</div>
+  </div>
+
+  <div id="dimx" class="map dimx">
+    <h2>❌ Dimensão-X</h2>
+    <div class="location">🕳️ Fendas dimensionais</div>
+    <div class="location">🩸 Território de Vecna</div>
+    <div class="location">⚡ Energia instável</div>
+    <div class="location">🕰️ Espaço fora do tempo</div>
+    <div class="location">☠️ Zona proibida</div>
+  </div>
+
+</div>
+
+<script>
+function showMap(id){
+  document.querySelectorAll('.map').forEach(m => m.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>

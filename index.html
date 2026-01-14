@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Stranger Things | Mundo Invertido</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Courier New', monospace;
+  background:#000;
+  color:#fff;
+}
+
+header{
+  text-align:center;
+  padding:40px;
+  background:radial-gradient(circle, #300000, #000);
+  border-bottom:3px solid darkred;
+}
+
+h1{
+  font-size:48px;
+  color:red;
+  text-shadow:0 0 20px darkred;
+  cursor:pointer;
+}
+
+nav{
+  margin-top:20px;
+}
+
+nav a{
+  color:#ff4444;
+  margin:0 10px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+section{
+  padding:40px;
+  border-bottom:1px solid #330000;
+}
+
+h2{
+  color:#ff5555;
+}
+
+.glitch{
+  animation: glitch 1s infinite;
+}
+
+@keyframes glitch{
+  0%{text-shadow:2px 0 red;}
+  50%{text-shadow:-2px 0 darkred;}
+  100%{text-shadow:2px 0 red;}
+}
+
+.secret-menu{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:black;
+  color:red;
+  text-align:center;
+  padding-top:100px;
+  z-index:999;
+}
+
+.secret-menu a{
+  display:block;
+  margin:20px;
+  color:red;
+  font-size:24px;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 id="title" class="glitch">STRANGER THINGS</h1>
+  <p>Arquivo confidencial – Hawkins, Indiana</p>
+
+  <nav>
+    <a href="quiz.html">Quiz</a>
+    <a href="musicas.html">Músicas</a>
+    <a href="viloes.html">Vilões</a>
+    <a href="mundo-invertido.html">Mundo Invertido</a>
+    <a href="mapa.html">Mapas</a>
+    <a href="linha-do-tempo.html">Linha do Tempo</a>
+  </nav>
+</header>
+
+<section>
+  <h2>👾 Sobre a Série</h2>
+  <p>
+    Stranger Things mistura ficção científica, terror e nostalgia dos anos 80.
+    Hawkins esconde segredos que ultrapassam a realidade.
+  </p>
+</section>
+
+<section>
+  <h2>🧠 Personagens</h2>
+  <ul>
+    <li>Eleven (011)</li>
+    <li>Mike Wheeler</li>
+    <li>Dustin Henderson</li>
+    <li>Lucas Sinclair</li>
+    <li>Max Mayfield</li>
+    <li>Will Byers</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🔥 Polêmicas & Teorias</h2>
+  <p>
+    O laboratório sabia de tudo?  
+    Vecna sempre esteve no controle?  
+    A Dimensão-X é o verdadeiro mundo?
+  </p>
+</section>
+
+<!-- MENU SECRETO -->
+<div class="secret-menu" id="secretMenu">
+  <h2>MENU SECRETO DESBLOQUEADO</h2>
+  <a href="final-secreto.html">Final Secreto</a>
+  <a href="mensagens.html">Mensagens Cifradas</a>
+  <a href="corrompida.html">Arquivo Corrompido</a>
+  <p>(Clique fora para fechar)</p>
+</div>
+
+<script>
+let clicks = 0;
+
+document.getElementById("title").onclick = () => {
+  clicks++;
+  if(clicks === 5){
+    document.getElementById("secretMenu").style.display = "block";
+    clicks = 0;
+  }
+};
+
+document.getElementById("secretMenu").onclick = () => {
+  document.getElementById("secretMenu").style.display = "none";
+};
+</script>
+
+</body>
+</html>
